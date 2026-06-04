@@ -1,12 +1,11 @@
 ==================================================
-SOBHA LIMITED INVESTMENT PROFILE SUMMARY
+SOBHA LIMITED PROFILE & VALUATION
 ==================================================
 
-Company Official Name : Sobha Limited
+Ticker Symbol         : SOBHA.NS
 Industry Sector       : Real Estate - Development
 Market Capitalization : INR 149,093,646,336
 Trailing P/E Ratio    : 104.107544
-Dividend Yield        : 43.0%
 52-Week High Price    : INR 1732.5
 52-Week Low Price     : INR 1130.0
 
